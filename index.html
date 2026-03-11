@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BMI Calculator</title>
+
+<style>
+body{
+font-family: Arial;
+text-align:center;
+margin-top:100px;
+}
+
+input{
+padding:8px;
+margin:5px;
+}
+
+button{
+padding:8px 15px;
+background:green;
+color:white;
+border:none;
+}
+
+#result{
+margin-top:20px;
+font-size:18px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>BMI Calculator</h2>
+
+<label>Weight (kg)</label><br>
+<input type="number" id="weight"><br>
+
+<label>Height (m)</label><br>
+<input type="number" id="height"><br><br>
+
+<button onclick="calculateBMI()">Calculate</button>
+
+<div id="result"></div>
+
+<script>
+
+function calculateBMI(){
+
+let weight = document.getElementById("weight").value;
+let height = document.getElementById("height").value;
+
+let bmi = weight / (height * height);
+
+let category="";
+
+if(bmi < 18.5)
+category="Underweight";
+
+else if(bmi < 24.9)
+category="Normal Weight";
+
+else if(bmi < 29.9)
+category="Overweight";
+
+else
+category="Obese";
+
+document.getElementById("result").innerHTML =
+"BMI: " + bmi.toFixed(2) + "<br>Category: " + category;
+
+}
+
+</script>
+
+</body>
+</html>
