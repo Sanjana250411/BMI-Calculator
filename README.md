@@ -1,4 +1,4 @@
-# 🧮 BMI Calculator
+# BMI Calculator
 
 BMI Calculator is a simple and responsive web application that calculates a user's **Body Mass Index (BMI)** based on their height and weight. It provides instant results along with the corresponding BMI category, helping users quickly understand their health status. The application is built using **HTML, CSS, and JavaScript**, offering a clean interface and real-time calculations.
 
@@ -15,9 +15,7 @@ BMI Calculator is a simple and responsive web application that calculates a user
 
 ---
 
-## 🌐 Live Demo
-
-👉 **Replit:** https://replit.com/@sanjanarajasek2/Health-Tracker
+## 🌐 Live Demo: https://replit.com/@sanjanarajasek2/Health-Tracker
 
 ---
 
@@ -139,8 +137,6 @@ This project is licensed under the MIT License.
 **Sanjana Rajasekaran**
 
 - GitHub: https://github.com/Sanjana250411
-- Replit: https://replit.com/@sanjanarajasek2/Health-Tracker
-
 ---
 
 ⭐ If you found this project useful, please consider giving it a **Star** on GitHub!
