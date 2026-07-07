@@ -15,7 +15,7 @@ BMI Calculator is a simple and responsive web application that calculates a user
 
 ---
 
-## 🌐 Live Demo: https://replit.com/@sanjanarajasek2/Health-Tracker
+## 🌐 Live Demo: https://health-tracker-bmi-734646590467.asia-southeast1.run.app
 
 ---
 
